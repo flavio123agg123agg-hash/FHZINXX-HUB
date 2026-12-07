@@ -449,7 +449,8 @@ local function T(t,n,cb,d)
 end
 local function L(t,n,a,b,d,cb)
  t:CreateSlider({Name=n,Range={a,b},Increment=1,CurrentValue=d,Callback=cb})
-endlocal t1=W:CreateTab("Aimbot","crosshair")
+end
+local t1=W:CreateTab("Aimbot","crosshair")
 T(t1,"Aimbot",function(v) S.aim=v end)
 t1:CreateDropdown({Name="Alvo",Options={"Cabeca","Corpo"},CurrentOption={"Cabeca"},MultipleOptions=false,Callback=function(o)
  local v=(type(o)=="table" and o[1]) or o
